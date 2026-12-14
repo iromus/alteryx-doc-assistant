@@ -1,0 +1,7 @@
+.env
+.env.*
+.claude/settings.local.json
+Thumbs.db
+.DS_Store
+__pycache__/
+results/latest/
